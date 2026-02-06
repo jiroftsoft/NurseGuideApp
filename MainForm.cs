@@ -77,19 +77,24 @@ namespace NurseGuideApp
         {
             _zoomInIcon?.Dispose();
             _zoomOutIcon?.Dispose();
-            _zoomInIcon = CreateMagnifierIcon(32, true);
-            _zoomOutIcon = CreateMagnifierIcon(32, false);
+            const int iconSize = 40;
+            _zoomInIcon = CreateMagnifierIcon(iconSize, true);
+            _zoomOutIcon = CreateMagnifierIcon(iconSize, false);
 
             btnZoomIn.Image = _zoomInIcon;
             btnZoomIn.ImageAlign = ContentAlignment.MiddleCenter;
             btnZoomIn.Text = "";
-            btnZoomIn.TextImageRelation = TextImageRelation.Overlay;
+            btnZoomIn.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnZoomIn.FlatAppearance.MouseOverBackColor = Color.FromArgb(159, 207, 230);
+            btnZoomIn.Size = new Size(iconSize + 8, iconSize + 6);
+            btnZoomIn.MinimumSize = new Size(iconSize + 8, iconSize + 6);
             toolTip1?.SetToolTip(btnZoomIn, "بزرگنمایی متن");
             btnZoomOut.Image = _zoomOutIcon;
             btnZoomOut.ImageAlign = ContentAlignment.MiddleCenter;
             btnZoomOut.Text = "";
             btnZoomOut.FlatAppearance.MouseOverBackColor = Color.FromArgb(189, 196, 204);
+            btnZoomOut.Size = new Size(iconSize + 8, iconSize + 6);
+            btnZoomOut.MinimumSize = new Size(iconSize + 8, iconSize + 6);
             toolTip1?.SetToolTip(btnZoomOut, "کوچکنمایی متن");
         }
 
@@ -99,19 +104,35 @@ namespace NurseGuideApp
             using (var g = Graphics.FromImage(bmp))
             {
                 g.SmoothingMode = SmoothingMode.AntiAlias;
-                var color = zoomIn ? AccentBlue : Color.FromArgb(127, 140, 154);
-                using (var pen = new Pen(color, 2.5f))
-                using (var brush = new SolidBrush(color))
+                g.InterpolationMode = InterpolationMode.HighQualityBicubic;
+                g.PixelOffsetMode = PixelOffsetMode.HighQuality;
+                float cx = size * 0.42f;
+                float cy = size * 0.42f;
+                float r = size * 0.28f;
+                var color = zoomIn ? AccentBlue : Color.FromArgb(100, 115, 130);
+                var colorBorder = zoomIn ? Color.FromArgb(61, 125, 173) : Color.FromArgb(80, 95, 110);
+
+                using (var pen = new Pen(colorBorder, 2.2f))
                 {
-                    var r = size / 4f;
-                    var cx = size * 0.4f;
-                    var cy = size * 0.4f;
                     g.DrawEllipse(pen, cx - r, cy - r, r * 2, r * 2);
-                    g.DrawLine(pen, cx + r * 0.7f, cy + r * 0.7f, cx + r * 1.8f, cy + r * 1.8f);
-                    using var font = new Font("Tahoma", zoomIn ? 14 : 12, FontStyle.Bold);
-                    var sf = new StringFormat { Alignment = StringAlignment.Center, LineAlignment = StringAlignment.Center };
-                    var rect = new RectangleF(0, 0, size * 0.7f, size * 0.7f);
-                    g.DrawString(zoomIn ? "+" : "−", font, brush, rect, sf);
+                    float handleEndX = cx + r * 1.35f;
+                    float handleEndY = cy + r * 1.35f;
+                    g.DrawLine(pen, cx + r * 0.65f, cy + r * 0.65f, handleEndX, handleEndY);
+                }
+
+                float symbolLen = size * 0.22f;
+                float stroke = Math.Max(2f, size * 0.08f);
+                using (var penSym = new Pen(color, stroke))
+                {
+                    penSym.StartCap = LineCap.Round;
+                    penSym.EndCap = LineCap.Round;
+                    if (zoomIn)
+                    {
+                        g.DrawLine(penSym, cx - symbolLen, cy, cx + symbolLen, cy);
+                        g.DrawLine(penSym, cx, cy - symbolLen, cx, cy + symbolLen);
+                    }
+                    else
+                        g.DrawLine(penSym, cx - symbolLen, cy, cx + symbolLen, cy);
                 }
             }
             return bmp;
@@ -186,7 +207,7 @@ namespace NurseGuideApp
             string category = cmbCategories.SelectedItem?.ToString() ?? "همه";
 
             _allFaqs = DatabaseHelper.SearchFAQs(search, category);
-            
+
             lstQuestions.Items.Clear();
             lstQuestions.DisplayMember = "Question";
             foreach (var faq in _allFaqs)
@@ -207,7 +228,7 @@ namespace NurseGuideApp
             lstQuestions.SelectedIndexChanged += LstQuestions_SelectedIndexChanged;
             lstQuestions.DrawItem += LstQuestions_DrawItem;
             splitContainer1.SplitterMoved += (_, __) => _userMovedSplitter = true;
-            
+
             btnAdd.Click += BtnAdd_Click;
             btnEdit.Click += BtnEdit_Click;
             btnDelete.Click += BtnDelete_Click;
@@ -387,9 +408,9 @@ namespace NurseGuideApp
         {
             if (lstQuestions.SelectedItem is FAQ faq)
             {
-                var result = MessageBox.Show($"آیا مطمئن هستید که می‌خواهید این سوال را حذف کنید؟\n\n{faq.Question}", 
+                var result = MessageBox.Show($"آیا مطمئن هستید که می‌خواهید این سوال را حذف کنید؟\n\n{faq.Question}",
                     "تأیید حذف", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-                
+
                 if (result == DialogResult.Yes)
                 {
                     try
@@ -615,7 +636,7 @@ namespace NurseGuideApp
         private void ApplyRoleBasedPermissions()
         {
             bool isAdmin = _sessionManager.IsAdmin;
-            
+
             // Show/hide management buttons based on role
             btnAdd.Visible = isAdmin;
             btnEdit.Visible = isAdmin;
@@ -629,6 +650,11 @@ namespace NurseGuideApp
             {
                 this.Text = $"راهنمای پرستاران - {_sessionManager.CurrentUser.DisplayName} ({(_sessionManager.IsAdmin ? "مدیر" : "کاربر")})";
             }
+        }
+
+        private void lstQuestions_SelectedIndexChanged_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

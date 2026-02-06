@@ -108,16 +108,22 @@ namespace NurseGuideApp
 
         private void lblDevName_Click(object sender, EventArgs e)
         {
-            string aboutMsg = "نرم‌افزار مدیریت راهنمای پرستاران\n\n" +
-                             "توسعه داده شده توسط: مهندس مهران سلطانی‌پور\n" +
+            string aboutMsg = "راهنمای پرستاری و مامایی\n\n" +
+                             "برنامه‌نویس: مهندس مهران سلطانی‌پور\n" +
                              "تاریخ انتشار: بهمن 1404\n" +
                              "شماره تماس: 09136381995\n\n" +
-                             "این نرم‌افزار با جدیدترین استانداردهای .NET 8 طراحی شده است.";
+                             "برنامه مشتاق ورد و مطالعه — طراحی شده برای یادگیری و استفادهٔ کادر درمانی.\n" +
+                             "با .NET 8";
 
-            MessageBox.Show(aboutMsg, "درباره توسعه‌دهنده", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(aboutMsg, "درباره برنامه", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void lblTitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblSubtitle_Click(object sender, EventArgs e)
         {
 
         }

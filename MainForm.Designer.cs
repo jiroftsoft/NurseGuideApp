@@ -28,449 +28,451 @@ namespace NurseGuideApp
         /// </summary>
         private void InitializeComponent()
         {
-            this.txtSearch = new System.Windows.Forms.TextBox();
-            this.cmbCategories = new System.Windows.Forms.ComboBox();
-            this.lstQuestions = new System.Windows.Forms.ListBox();
-            this.rtbAnswer = new System.Windows.Forms.RichTextBox();
-            this.lblSearch = new System.Windows.Forms.Label();
-            this.lblCategory = new System.Windows.Forms.Label();
-            this.lblLastUpdated = new System.Windows.Forms.Label();
-            this.splitContainer1 = new System.Windows.Forms.SplitContainer();
-            this.panelListContainer = new System.Windows.Forms.Panel();
-            this.lblQuestionsTitle = new System.Windows.Forms.Label();
-            this.panelAnswerContainer = new System.Windows.Forms.Panel();
-            this.flpAttachments = new System.Windows.Forms.FlowLayoutPanel();
-            this.picImagePreview = new System.Windows.Forms.PictureBox();
-            this.flpImageThumbs = new System.Windows.Forms.FlowLayoutPanel();
-            this.panelTop = new System.Windows.Forms.Panel();
-            this.flowLayoutSearch = new System.Windows.Forms.FlowLayoutPanel();
-            this.panelButtonsArea = new System.Windows.Forms.Panel();
-            this.flowLayoutUserButtons = new System.Windows.Forms.FlowLayoutPanel();
-            this.panelButtons = new System.Windows.Forms.Panel();
-            this.btnZoomOut = new System.Windows.Forms.Button();
-            this.btnZoomIn = new System.Windows.Forms.Button();
-            this.btnPrint = new System.Windows.Forms.Button();
-            this.btnStructure = new System.Windows.Forms.Button();
-            this.btnAdd = new System.Windows.Forms.Button();
-            this.btnEdit = new System.Windows.Forms.Button();
-            this.btnDelete = new System.Windows.Forms.Button();
-            this.btnManageCategories = new System.Windows.Forms.Button();
-            this.btnManageStructure = new System.Windows.Forms.Button();
-            this.btnLogout = new System.Windows.Forms.Button();
-            this.toolTip1 = new System.Windows.Forms.ToolTip();
-            ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
-            this.splitContainer1.Panel1.SuspendLayout();
-            this.splitContainer1.Panel2.SuspendLayout();
-            this.splitContainer1.SuspendLayout();
-            this.panelTop.SuspendLayout();
-            this.flowLayoutSearch.SuspendLayout();
-            this.panelButtonsArea.SuspendLayout();
-            this.flowLayoutUserButtons.SuspendLayout();
-            this.panelButtons.SuspendLayout();
-            this.panelListContainer.SuspendLayout();
-            this.panelAnswerContainer.SuspendLayout();
-            this.SuspendLayout();
-            // 
-            // panelTop
-            // 
-            this.panelTop.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(238)))), ((int)(((byte)(242)))));
-            this.panelTop.Controls.Add(this.panelButtonsArea);
-            this.panelTop.Controls.Add(this.flowLayoutSearch);
-            this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelTop.Location = new System.Drawing.Point(0, 0);
-            this.panelTop.Name = "panelTop";
-            this.panelTop.Padding = new System.Windows.Forms.Padding(12);
-            this.panelTop.Size = new System.Drawing.Size(900, 120);
-            this.panelTop.TabIndex = 0;
-            // 
-            // flowLayoutSearch
-            // 
-            this.flowLayoutSearch.Controls.Add(this.lblSearch);
-            this.flowLayoutSearch.Controls.Add(this.txtSearch);
-            this.flowLayoutSearch.Controls.Add(this.lblCategory);
-            this.flowLayoutSearch.Controls.Add(this.cmbCategories);
-            this.flowLayoutSearch.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.flowLayoutSearch.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
-            this.flowLayoutSearch.Location = new System.Drawing.Point(412, 12);
-            this.flowLayoutSearch.Name = "flowLayoutSearch";
-            this.flowLayoutSearch.Padding = new System.Windows.Forms.Padding(0, 6, 0, 6);
-            this.flowLayoutSearch.Size = new System.Drawing.Size(476, 96);
-            this.flowLayoutSearch.TabIndex = 0;
-            this.flowLayoutSearch.WrapContents = false;
-            // 
-            // lblSearch
-            // 
-            this.lblSearch.AutoSize = true;
-            this.lblSearch.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblSearch.Location = new System.Drawing.Point(408, 7);
-            this.lblSearch.Margin = new System.Windows.Forms.Padding(0, 8, 4, 0);
-            this.lblSearch.Name = "lblSearch";
-            this.lblSearch.Size = new System.Drawing.Size(57, 21);
-            this.lblSearch.TabIndex = 0;
-            this.lblSearch.Text = "جستجو:";
-            this.lblSearch.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            components = new System.ComponentModel.Container();
+            txtSearch = new TextBox();
+            cmbCategories = new ComboBox();
+            lstQuestions = new ListBox();
+            rtbAnswer = new RichTextBox();
+            lblSearch = new Label();
+            lblCategory = new Label();
+            lblLastUpdated = new Label();
+            splitContainer1 = new SplitContainer();
+            panelListContainer = new Panel();
+            lblQuestionsTitle = new Label();
+            panelAnswerContainer = new Panel();
+            flpImageThumbs = new FlowLayoutPanel();
+            picImagePreview = new PictureBox();
+            flpAttachments = new FlowLayoutPanel();
+            panelTop = new Panel();
+            panelButtonsArea = new Panel();
+            flowLayoutUserButtons = new FlowLayoutPanel();
+            btnLogout = new Button();
+            btnStructure = new Button();
+            btnPrint = new Button();
+            btnZoomOut = new Button();
+            btnZoomIn = new Button();
+            panelButtons = new Panel();
+            btnManageStructure = new Button();
+            btnManageCategories = new Button();
+            btnDelete = new Button();
+            btnEdit = new Button();
+            btnAdd = new Button();
+            flowLayoutSearch = new FlowLayoutPanel();
+            toolTip1 = new ToolTip(components);
+            ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
+            splitContainer1.Panel1.SuspendLayout();
+            splitContainer1.Panel2.SuspendLayout();
+            splitContainer1.SuspendLayout();
+            panelListContainer.SuspendLayout();
+            panelAnswerContainer.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picImagePreview).BeginInit();
+            panelTop.SuspendLayout();
+            panelButtonsArea.SuspendLayout();
+            flowLayoutUserButtons.SuspendLayout();
+            panelButtons.SuspendLayout();
+            flowLayoutSearch.SuspendLayout();
+            SuspendLayout();
             // 
             // txtSearch
             // 
-            this.txtSearch.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtSearch.Location = new System.Drawing.Point(268, 4);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(8, 0, 12, 0);
-            this.txtSearch.MinimumSize = new System.Drawing.Size(240, 34);
-            this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(248, 28);
-            this.txtSearch.TabIndex = 1;
-            // 
-            // lblCategory
-            // 
-            this.lblCategory.AutoSize = true;
-            this.lblCategory.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblCategory.Location = new System.Drawing.Point(247, 7);
-            this.lblCategory.Name = "lblCategory";
-            this.lblCategory.Size = new System.Drawing.Size(78, 21);
-            this.lblCategory.Margin = new System.Windows.Forms.Padding(0, 8, 4, 0);
-            this.lblCategory.TabIndex = 2;
-            this.lblCategory.Text = "دسته‌بندی:";
-            this.lblCategory.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            txtSearch.Font = new Font("Tahoma", 10.2F);
+            txtSearch.Location = new Point(74, 5);
+            txtSearch.Margin = new Padding(8, 0, 11, 0);
+            txtSearch.MinimumSize = new Size(239, 34);
+            txtSearch.Name = "txtSearch";
+            txtSearch.Size = new Size(249, 34);
+            txtSearch.TabIndex = 1;
             // 
             // cmbCategories
             // 
-            this.cmbCategories.DropDownHeight = 260;
-            this.cmbCategories.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbCategories.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.cmbCategories.FormattingEnabled = true;
-            this.cmbCategories.IntegralHeight = false;
-            this.cmbCategories.Location = new System.Drawing.Point(56, 4);
-            this.cmbCategories.Margin = new System.Windows.Forms.Padding(8, 0, 0, 0);
-            this.cmbCategories.MinimumSize = new System.Drawing.Size(200, 0);
-            this.cmbCategories.Name = "cmbCategories";
-            this.cmbCategories.Size = new System.Drawing.Size(218, 29);
-            this.cmbCategories.TabIndex = 3;
-            // 
-            // panelButtonsArea
-            // 
-            this.panelButtonsArea.Controls.Add(this.flowLayoutUserButtons);
-            this.panelButtonsArea.Controls.Add(this.panelButtons);
-            this.panelButtonsArea.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panelButtonsArea.Location = new System.Drawing.Point(488, 12);
-            this.panelButtonsArea.Name = "panelButtonsArea";
-            this.panelButtonsArea.Size = new System.Drawing.Size(560, 96);
-            this.panelButtonsArea.TabIndex = 1;
-            // 
-            // flowLayoutUserButtons
-            // 
-            this.flowLayoutUserButtons.Controls.Add(this.btnLogout);
-            this.flowLayoutUserButtons.Controls.Add(this.btnStructure);
-            this.flowLayoutUserButtons.Controls.Add(this.btnPrint);
-            this.flowLayoutUserButtons.Controls.Add(this.btnZoomOut);
-            this.flowLayoutUserButtons.Controls.Add(this.btnZoomIn);
-            this.flowLayoutUserButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
-            this.flowLayoutUserButtons.Location = new System.Drawing.Point(0, 0);
-            this.flowLayoutUserButtons.Name = "flowLayoutUserButtons";
-            this.flowLayoutUserButtons.Padding = new System.Windows.Forms.Padding(0, 2, 0, 2);
-            this.flowLayoutUserButtons.Size = new System.Drawing.Size(400, 44);
-            this.flowLayoutUserButtons.TabIndex = 0;
-            this.flowLayoutUserButtons.WrapContents = false;
-            // 
-            // btnLogout
-            // 
-            this.btnLogout.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnLogout.Location = new System.Drawing.Point(306, 5);
-            this.btnLogout.MinimumSize = new System.Drawing.Size(90, 36);
-            this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(91, 36);
-            this.btnLogout.TabIndex = 0;
-            this.btnLogout.Text = "خروج";
-            this.btnLogout.UseVisualStyleBackColor = true;
-            // 
-            // btnPrint
-            // 
-            this.btnPrint.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnPrint.Location = new System.Drawing.Point(164, 5);
-            this.btnPrint.MinimumSize = new System.Drawing.Size(130, 36);
-            this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(138, 36);
-            this.btnPrint.TabIndex = 1;
-            this.btnPrint.Text = "چاپ این مطلب";
-            this.btnPrint.UseVisualStyleBackColor = true;
-            // 
-            // btnStructure
-            // 
-            this.btnStructure.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnStructure.Location = new System.Drawing.Point(164, 5);
-            this.btnStructure.MinimumSize = new System.Drawing.Size(130, 36);
-            this.btnStructure.Name = "btnStructure";
-            this.btnStructure.Size = new System.Drawing.Size(138, 36);
-            this.btnStructure.TabIndex = 5;
-            this.btnStructure.Text = "ساختار بیمارستان";
-            this.btnStructure.UseVisualStyleBackColor = true;
-            // 
-            // btnZoomOut
-            // 
-            this.btnZoomOut.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(216)))), ((int)(((byte)(222)))));
-            this.btnZoomOut.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(188)))), ((int)(((byte)(198)))));
-            this.btnZoomOut.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnZoomOut.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnZoomOut.Location = new System.Drawing.Point(118, 5);
-            this.btnZoomOut.MinimumSize = new System.Drawing.Size(44, 36);
-            this.btnZoomOut.Name = "btnZoomOut";
-            this.btnZoomOut.Size = new System.Drawing.Size(44, 36);
-            this.btnZoomOut.TabIndex = 2;
-            this.btnZoomOut.Text = "−";
-            this.btnZoomOut.UseVisualStyleBackColor = false;
-            // 
-            // btnZoomIn
-            // 
-            this.btnZoomIn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(217)))), ((int)(((byte)(236)))));
-            this.btnZoomIn.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(155)))), ((int)(((byte)(213)))));
-            this.btnZoomIn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnZoomIn.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnZoomIn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
-            this.btnZoomIn.Location = new System.Drawing.Point(68, 5);
-            this.btnZoomIn.MinimumSize = new System.Drawing.Size(44, 36);
-            this.btnZoomIn.Name = "btnZoomIn";
-            this.btnZoomIn.Size = new System.Drawing.Size(44, 36);
-            this.btnZoomIn.TabIndex = 3;
-            this.btnZoomIn.Text = "+";
-            this.btnZoomIn.UseVisualStyleBackColor = false;
-            // 
-            // panelButtons
-            // 
-            this.panelButtons.Controls.Add(this.btnManageStructure);
-            this.panelButtons.Controls.Add(this.btnManageCategories);
-            this.panelButtons.Controls.Add(this.btnDelete);
-            this.panelButtons.Controls.Add(this.btnEdit);
-            this.panelButtons.Controls.Add(this.btnAdd);
-            this.panelButtons.Location = new System.Drawing.Point(0, 50);
-            this.panelButtons.Name = "panelButtons";
-            this.panelButtons.Size = new System.Drawing.Size(560, 46);
-            this.panelButtons.TabIndex = 1;
-            this.panelButtons.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            // 
-            // btnAdd
-            // 
-            this.btnAdd.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnAdd.Location = new System.Drawing.Point(220, 4);
-            this.btnAdd.MinimumSize = new System.Drawing.Size(100, 36);
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(106, 36);
-            this.btnAdd.TabIndex = 0;
-            this.btnAdd.Text = "افزودن سوال";
-            this.btnAdd.UseVisualStyleBackColor = true;
-            // 
-            // btnEdit
-            // 
-            this.btnEdit.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnEdit.Location = new System.Drawing.Point(112, 4);
-            this.btnEdit.MinimumSize = new System.Drawing.Size(100, 36);
-            this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Size = new System.Drawing.Size(106, 36);
-            this.btnEdit.TabIndex = 1;
-            this.btnEdit.Text = "ویرایش";
-            this.btnEdit.UseVisualStyleBackColor = true;
-            // 
-            // btnDelete
-            // 
-            this.btnDelete.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnDelete.Location = new System.Drawing.Point(4, 4);
-            this.btnDelete.MinimumSize = new System.Drawing.Size(100, 36);
-            this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(106, 36);
-            this.btnDelete.TabIndex = 2;
-            this.btnDelete.Text = "حذف";
-            this.btnDelete.UseVisualStyleBackColor = true;
-            // 
-            // btnManageCategories
-            // 
-            this.btnManageCategories.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnManageCategories.Location = new System.Drawing.Point(328, 4);
-            this.btnManageCategories.MinimumSize = new System.Drawing.Size(108, 36);
-            this.btnManageCategories.Name = "btnManageCategories";
-            this.btnManageCategories.Size = new System.Drawing.Size(114, 36);
-            this.btnManageCategories.TabIndex = 3;
-            this.btnManageCategories.Text = "مدیریت دسته‌ها";
-            this.btnManageCategories.UseVisualStyleBackColor = true;
-            // 
-            // btnManageStructure
-            // 
-            this.btnManageStructure.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnManageStructure.Location = new System.Drawing.Point(436, 4);
-            this.btnManageStructure.MinimumSize = new System.Drawing.Size(120, 36);
-            this.btnManageStructure.Name = "btnManageStructure";
-            this.btnManageStructure.Size = new System.Drawing.Size(122, 36);
-            this.btnManageStructure.TabIndex = 6;
-            this.btnManageStructure.Text = "مدیریت ساختار";
-            this.btnManageStructure.UseVisualStyleBackColor = true;
-            // 
-            // panelListContainer
-            // 
-            this.panelListContainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(246)))), ((int)(((byte)(243)))));
-            this.panelListContainer.Controls.Add(this.lstQuestions);
-            this.panelListContainer.Controls.Add(this.lblQuestionsTitle);
-            this.panelListContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelListContainer.Location = new System.Drawing.Point(0, 0);
-            this.panelListContainer.Name = "panelListContainer";
-            this.panelListContainer.Size = new System.Drawing.Size(286, 430);
-            this.panelListContainer.TabIndex = 0;
-            this.panelListContainer.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            // 
-            // lblQuestionsTitle
-            // 
-            this.lblQuestionsTitle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(155)))), ((int)(((byte)(213)))));
-            this.lblQuestionsTitle.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblQuestionsTitle.Font = new System.Drawing.Font("Tahoma", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblQuestionsTitle.ForeColor = System.Drawing.Color.White;
-            this.lblQuestionsTitle.Location = new System.Drawing.Point(0, 0);
-            this.lblQuestionsTitle.Name = "lblQuestionsTitle";
-            this.lblQuestionsTitle.Padding = new System.Windows.Forms.Padding(8, 6, 8, 6);
-            this.lblQuestionsTitle.Size = new System.Drawing.Size(286, 36);
-            this.lblQuestionsTitle.TabIndex = 0;
-            this.lblQuestionsTitle.Text = "سوالات برای مطالعه";
-            this.lblQuestionsTitle.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            cmbCategories.DropDownHeight = 260;
+            cmbCategories.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbCategories.Font = new Font("Tahoma", 10.2F);
+            cmbCategories.FormattingEnabled = true;
+            cmbCategories.IntegralHeight = false;
+            cmbCategories.Location = new Point(412, 5);
+            cmbCategories.Margin = new Padding(8, 0, 0, 0);
+            cmbCategories.MinimumSize = new Size(201, 0);
+            cmbCategories.Name = "cmbCategories";
+            cmbCategories.Size = new Size(218, 25);
+            cmbCategories.TabIndex = 3;
             // 
             // lstQuestions
             // 
-            this.lstQuestions.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(251)))), ((int)(((byte)(248)))));
-            this.lstQuestions.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.lstQuestions.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.lstQuestions.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lstQuestions.FormattingEnabled = true;
-            this.lstQuestions.ItemHeight = 34;
-            this.lstQuestions.Location = new System.Drawing.Point(0, 36);
-            this.lstQuestions.Name = "lstQuestions";
-            this.lstQuestions.Size = new System.Drawing.Size(286, 394);
-            this.lstQuestions.TabIndex = 1;
-            this.lstQuestions.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            // 
-            // panelAnswerContainer
-            // 
-            this.panelAnswerContainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(253)))), ((int)(((byte)(251)))));
-            this.panelAnswerContainer.Controls.Add(this.rtbAnswer);
-            this.panelAnswerContainer.Controls.Add(this.flpImageThumbs);
-            this.panelAnswerContainer.Controls.Add(this.picImagePreview);
-            this.panelAnswerContainer.Controls.Add(this.flpAttachments);
-            this.panelAnswerContainer.Controls.Add(this.lblLastUpdated);
-            this.panelAnswerContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelAnswerContainer.Location = new System.Drawing.Point(0, 0);
-            this.panelAnswerContainer.Name = "panelAnswerContainer";
-            this.panelAnswerContainer.Size = new System.Drawing.Size(608, 430);
-            this.panelAnswerContainer.TabIndex = 0;
-            this.panelAnswerContainer.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            // 
-            // flpAttachments
-            // 
-            this.flpAttachments.AutoScroll = true;
-            this.flpAttachments.Dock = System.Windows.Forms.DockStyle.Top;
-            this.flpAttachments.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
-            this.flpAttachments.Location = new System.Drawing.Point(0, 28);
-            this.flpAttachments.Name = "flpAttachments";
-            this.flpAttachments.Padding = new System.Windows.Forms.Padding(8, 2, 8, 2);
-            this.flpAttachments.Size = new System.Drawing.Size(608, 34);
-            this.flpAttachments.TabIndex = 2;
-            this.flpAttachments.WrapContents = false;
-            // 
-            // picImagePreview
-            // 
-            this.picImagePreview.BackColor = System.Drawing.Color.White;
-            this.picImagePreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.picImagePreview.Dock = System.Windows.Forms.DockStyle.Top;
-            this.picImagePreview.Location = new System.Drawing.Point(0, 62);
-            this.picImagePreview.Name = "picImagePreview";
-            this.picImagePreview.Size = new System.Drawing.Size(608, 220);
-            this.picImagePreview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picImagePreview.TabIndex = 3;
-            this.picImagePreview.TabStop = false;
-            // 
-            // flpImageThumbs
-            // 
-            this.flpImageThumbs.AutoScroll = true;
-            this.flpImageThumbs.Dock = System.Windows.Forms.DockStyle.Top;
-            this.flpImageThumbs.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
-            this.flpImageThumbs.Location = new System.Drawing.Point(0, 282);
-            this.flpImageThumbs.Name = "flpImageThumbs";
-            this.flpImageThumbs.Padding = new System.Windows.Forms.Padding(8, 6, 8, 6);
-            this.flpImageThumbs.Size = new System.Drawing.Size(608, 86);
-            this.flpImageThumbs.TabIndex = 4;
-            this.flpImageThumbs.WrapContents = false;
-            // 
-            // lblLastUpdated
-            // 
-            this.lblLastUpdated.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblLastUpdated.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblLastUpdated.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(127)))), ((int)(((byte)(140)))), ((int)(((byte)(154)))));
-            this.lblLastUpdated.Location = new System.Drawing.Point(0, 0);
-            this.lblLastUpdated.Name = "lblLastUpdated";
-            this.lblLastUpdated.Padding = new System.Windows.Forms.Padding(8, 6, 8, 4);
-            this.lblLastUpdated.Size = new System.Drawing.Size(608, 28);
-            this.lblLastUpdated.TabIndex = 1;
-            this.lblLastUpdated.Text = "";
+            lstQuestions.BackColor = Color.FromArgb(255, 251, 248);
+            lstQuestions.BorderStyle = BorderStyle.None;
+            lstQuestions.Dock = DockStyle.Fill;
+            lstQuestions.DrawMode = DrawMode.OwnerDrawFixed;
+            lstQuestions.Font = new Font("B Nazanin", 12F, FontStyle.Regular, GraphicsUnit.Point, 178);
+            lstQuestions.FormattingEnabled = true;
+            lstQuestions.ItemHeight = 34;
+            lstQuestions.Location = new Point(0, 43);
+            lstQuestions.Name = "lstQuestions";
+            lstQuestions.Size = new Size(297, 386);
+            lstQuestions.TabIndex = 1;
+            lstQuestions.SelectedIndexChanged += lstQuestions_SelectedIndexChanged_1;
             // 
             // rtbAnswer
             // 
-            this.rtbAnswer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(253)))), ((int)(((byte)(251)))));
-            this.rtbAnswer.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.rtbAnswer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.rtbAnswer.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.rtbAnswer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.rtbAnswer.Location = new System.Drawing.Point(0, 368);
-            this.rtbAnswer.Margin = new System.Windows.Forms.Padding(8);
-            this.rtbAnswer.Name = "rtbAnswer";
-            this.rtbAnswer.ReadOnly = true;
-            this.rtbAnswer.Size = new System.Drawing.Size(608, 62);
-            this.rtbAnswer.TabIndex = 0;
-            this.rtbAnswer.Text = "";
+            rtbAnswer.BackColor = Color.FromArgb(255, 253, 251);
+            rtbAnswer.BorderStyle = BorderStyle.None;
+            rtbAnswer.Dock = DockStyle.Fill;
+            rtbAnswer.Font = new Font("Tahoma", 12F);
+            rtbAnswer.ForeColor = Color.FromArgb(44, 62, 80);
+            rtbAnswer.Location = new Point(0, 369);
+            rtbAnswer.Margin = new Padding(8);
+            rtbAnswer.Name = "rtbAnswer";
+            rtbAnswer.ReadOnly = true;
+            rtbAnswer.Size = new Size(598, 60);
+            rtbAnswer.TabIndex = 0;
+            rtbAnswer.Text = "";
             // 
-            // splitContainer1 — چپ: سوالات، راست: پاسخ (کل فضا)
+            // lblSearch
             // 
-            this.splitContainer1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.splitContainer1.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
-            this.splitContainer1.Location = new System.Drawing.Point(0, 120);
-            this.splitContainer1.Name = "splitContainer1";
-            this.splitContainer1.Orientation = System.Windows.Forms.Orientation.Vertical;
-            this.splitContainer1.Panel1MinSize = 260;
-            this.splitContainer1.Panel2MinSize = 400;
-            this.splitContainer1.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.splitContainer1.Size = new System.Drawing.Size(900, 430);
-            // default is overridden on first show to 30/70
-            this.splitContainer1.SplitterDistance = 286;
-            this.splitContainer1.SplitterWidth = 6;
-            this.splitContainer1.TabIndex = 1;
+            lblSearch.AutoSize = true;
+            lblSearch.Font = new Font("Tahoma", 10.2F);
+            lblSearch.Location = new Point(5, 13);
+            lblSearch.Margin = new Padding(0, 8, 5, 0);
+            lblSearch.Name = "lblSearch";
+            lblSearch.Size = new Size(58, 17);
+            lblSearch.TabIndex = 0;
+            lblSearch.Text = "جستجو:";
+            lblSearch.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // splitContainer1.Panel1 — لیست سوالات (سمت چپ)
+            // lblCategory
             // 
-            this.splitContainer1.Panel1.Controls.Add(this.panelListContainer);
-            this.splitContainer1.Panel1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            lblCategory.AutoSize = true;
+            lblCategory.Font = new Font("Tahoma", 10.2F);
+            lblCategory.Location = new Point(336, 13);
+            lblCategory.Margin = new Padding(0, 8, 5, 0);
+            lblCategory.Name = "lblCategory";
+            lblCategory.Size = new Size(76, 17);
+            lblCategory.TabIndex = 2;
+            lblCategory.Text = "دسته‌بندی:";
+            lblCategory.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // splitContainer1.Panel2 — محیط مطالعه/پاسخ (سمت راست، پر کردن کل فضا)
+            // lblLastUpdated
             // 
-            this.splitContainer1.Panel2.Controls.Add(this.panelAnswerContainer);
-            this.splitContainer1.Panel2.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            lblLastUpdated.Dock = DockStyle.Top;
+            lblLastUpdated.Font = new Font("Tahoma", 9F);
+            lblLastUpdated.ForeColor = Color.FromArgb(127, 140, 154);
+            lblLastUpdated.Location = new Point(0, 0);
+            lblLastUpdated.Name = "lblLastUpdated";
+            lblLastUpdated.Padding = new Padding(8, 5, 8, 4);
+            lblLastUpdated.Size = new Size(598, 28);
+            lblLastUpdated.TabIndex = 1;
+            // 
+            // splitContainer1
+            // 
+            splitContainer1.Dock = DockStyle.Fill;
+            splitContainer1.FixedPanel = FixedPanel.Panel1;
+            splitContainer1.Location = new Point(0, 120);
+            splitContainer1.Name = "splitContainer1";
+            // 
+            // splitContainer1.Panel1
+            // 
+            splitContainer1.Panel1.Controls.Add(panelListContainer);
+            splitContainer1.Panel1.RightToLeft = RightToLeft.Yes;
+            splitContainer1.Panel1MinSize = 260;
+            // 
+            // splitContainer1.Panel2
+            // 
+            splitContainer1.Panel2.Controls.Add(panelAnswerContainer);
+            splitContainer1.Panel2.RightToLeft = RightToLeft.Yes;
+            splitContainer1.Panel2MinSize = 400;
+            splitContainer1.RightToLeft = RightToLeft.No;
+            splitContainer1.Size = new Size(901, 429);
+            splitContainer1.SplitterDistance = 297;
+            splitContainer1.SplitterWidth = 6;
+            splitContainer1.TabIndex = 1;
+            // 
+            // panelListContainer
+            // 
+            panelListContainer.BackColor = Color.FromArgb(248, 246, 243);
+            panelListContainer.Controls.Add(lstQuestions);
+            panelListContainer.Controls.Add(lblQuestionsTitle);
+            panelListContainer.Dock = DockStyle.Fill;
+            panelListContainer.Location = new Point(0, 0);
+            panelListContainer.Name = "panelListContainer";
+            panelListContainer.RightToLeft = RightToLeft.Yes;
+            panelListContainer.Size = new Size(297, 429);
+            panelListContainer.TabIndex = 0;
+            // 
+            // lblQuestionsTitle
+            // 
+            lblQuestionsTitle.BackColor = Color.FromArgb(91, 155, 213);
+            lblQuestionsTitle.Dock = DockStyle.Top;
+            lblQuestionsTitle.Font = new Font("B Nazanin", 12F, FontStyle.Bold, GraphicsUnit.Point, 178);
+            lblQuestionsTitle.ForeColor = Color.White;
+            lblQuestionsTitle.Location = new Point(0, 0);
+            lblQuestionsTitle.Name = "lblQuestionsTitle";
+            lblQuestionsTitle.Padding = new Padding(8, 5, 8, 5);
+            lblQuestionsTitle.Size = new Size(297, 43);
+            lblQuestionsTitle.TabIndex = 0;
+            lblQuestionsTitle.Text = "سوالات برای مطالعه";
+            lblQuestionsTitle.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // panelAnswerContainer
+            // 
+            panelAnswerContainer.BackColor = Color.FromArgb(255, 253, 251);
+            panelAnswerContainer.Controls.Add(rtbAnswer);
+            panelAnswerContainer.Controls.Add(flpImageThumbs);
+            panelAnswerContainer.Controls.Add(picImagePreview);
+            panelAnswerContainer.Controls.Add(flpAttachments);
+            panelAnswerContainer.Controls.Add(lblLastUpdated);
+            panelAnswerContainer.Dock = DockStyle.Fill;
+            panelAnswerContainer.Location = new Point(0, 0);
+            panelAnswerContainer.Name = "panelAnswerContainer";
+            panelAnswerContainer.RightToLeft = RightToLeft.Yes;
+            panelAnswerContainer.Size = new Size(598, 429);
+            panelAnswerContainer.TabIndex = 0;
+            // 
+            // flpImageThumbs
+            // 
+            flpImageThumbs.AutoScroll = true;
+            flpImageThumbs.Dock = DockStyle.Top;
+            flpImageThumbs.FlowDirection = FlowDirection.RightToLeft;
+            flpImageThumbs.Font = new Font("B Nazanin", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 178);
+            flpImageThumbs.Location = new Point(0, 284);
+            flpImageThumbs.Name = "flpImageThumbs";
+            flpImageThumbs.Padding = new Padding(8, 5, 8, 5);
+            flpImageThumbs.Size = new Size(598, 85);
+            flpImageThumbs.TabIndex = 4;
+            flpImageThumbs.WrapContents = false;
+            // 
+            // picImagePreview
+            // 
+            picImagePreview.BackColor = Color.White;
+            picImagePreview.BorderStyle = BorderStyle.FixedSingle;
+            picImagePreview.Dock = DockStyle.Top;
+            picImagePreview.Location = new Point(0, 63);
+            picImagePreview.Name = "picImagePreview";
+            picImagePreview.Size = new Size(598, 221);
+            picImagePreview.SizeMode = PictureBoxSizeMode.Zoom;
+            picImagePreview.TabIndex = 3;
+            picImagePreview.TabStop = false;
+            // 
+            // flpAttachments
+            // 
+            flpAttachments.AutoScroll = true;
+            flpAttachments.Dock = DockStyle.Top;
+            flpAttachments.FlowDirection = FlowDirection.RightToLeft;
+            flpAttachments.Location = new Point(0, 28);
+            flpAttachments.Name = "flpAttachments";
+            flpAttachments.Padding = new Padding(8, 3, 8, 3);
+            flpAttachments.Size = new Size(598, 35);
+            flpAttachments.TabIndex = 2;
+            flpAttachments.WrapContents = false;
+            // 
+            // panelTop
+            // 
+            panelTop.BackColor = Color.FromArgb(232, 238, 242);
+            panelTop.Controls.Add(panelButtonsArea);
+            panelTop.Controls.Add(flowLayoutSearch);
+            panelTop.Dock = DockStyle.Top;
+            panelTop.Location = new Point(0, 0);
+            panelTop.Name = "panelTop";
+            panelTop.Padding = new Padding(11, 12, 11, 12);
+            panelTop.Size = new Size(901, 120);
+            panelTop.TabIndex = 0;
+            // 
+            // panelButtonsArea
+            // 
+            panelButtonsArea.Controls.Add(flowLayoutUserButtons);
+            panelButtonsArea.Controls.Add(panelButtons);
+            panelButtonsArea.Dock = DockStyle.Right;
+            panelButtonsArea.Location = new Point(330, 12);
+            panelButtonsArea.Name = "panelButtonsArea";
+            panelButtonsArea.Size = new Size(560, 96);
+            panelButtonsArea.TabIndex = 1;
+            // 
+            // flowLayoutUserButtons
+            // 
+            flowLayoutUserButtons.Controls.Add(btnLogout);
+            flowLayoutUserButtons.Controls.Add(btnStructure);
+            flowLayoutUserButtons.Controls.Add(btnPrint);
+            flowLayoutUserButtons.Controls.Add(btnZoomOut);
+            flowLayoutUserButtons.Controls.Add(btnZoomIn);
+            flowLayoutUserButtons.FlowDirection = FlowDirection.RightToLeft;
+            flowLayoutUserButtons.Location = new Point(0, 0);
+            flowLayoutUserButtons.Name = "flowLayoutUserButtons";
+            flowLayoutUserButtons.Padding = new Padding(0, 3, 0, 3);
+            flowLayoutUserButtons.Size = new Size(559, 44);
+            flowLayoutUserButtons.TabIndex = 0;
+            flowLayoutUserButtons.WrapContents = false;
+            // 
+            // btnLogout
+            // 
+            btnLogout.Font = new Font("Tahoma", 10.2F);
+            btnLogout.Location = new Point(3, 6);
+            btnLogout.MinimumSize = new Size(90, 36);
+            btnLogout.Name = "btnLogout";
+            btnLogout.Size = new Size(91, 36);
+            btnLogout.TabIndex = 0;
+            btnLogout.Text = "خروج";
+            btnLogout.UseVisualStyleBackColor = true;
+            // 
+            // btnStructure
+            // 
+            btnStructure.Font = new Font("Tahoma", 10.2F);
+            btnStructure.Location = new Point(100, 6);
+            btnStructure.MinimumSize = new Size(130, 36);
+            btnStructure.Name = "btnStructure";
+            btnStructure.Size = new Size(138, 36);
+            btnStructure.TabIndex = 5;
+            btnStructure.Text = "ساختار بیمارستان";
+            btnStructure.UseVisualStyleBackColor = true;
+            // 
+            // btnPrint
+            // 
+            btnPrint.Font = new Font("Tahoma", 10.2F);
+            btnPrint.Location = new Point(244, 6);
+            btnPrint.MinimumSize = new Size(130, 36);
+            btnPrint.Name = "btnPrint";
+            btnPrint.Size = new Size(138, 36);
+            btnPrint.TabIndex = 1;
+            btnPrint.Text = "چاپ این مطلب";
+            btnPrint.UseVisualStyleBackColor = true;
+            // 
+            // btnZoomOut
+            // 
+            btnZoomOut.BackColor = Color.FromArgb(209, 216, 222);
+            btnZoomOut.FlatAppearance.BorderColor = Color.FromArgb(180, 188, 198);
+            btnZoomOut.FlatStyle = FlatStyle.Flat;
+            btnZoomOut.Font = new Font("Tahoma", 10.2F);
+            btnZoomOut.Location = new Point(388, 6);
+            btnZoomOut.MinimumSize = new Size(43, 36);
+            btnZoomOut.Name = "btnZoomOut";
+            btnZoomOut.Size = new Size(62, 36);
+            btnZoomOut.TabIndex = 2;
+            btnZoomOut.Text = "−";
+            btnZoomOut.UseVisualStyleBackColor = false;
+            // 
+            // btnZoomIn
+            // 
+            btnZoomIn.BackColor = Color.FromArgb(179, 217, 236);
+            btnZoomIn.FlatAppearance.BorderColor = Color.FromArgb(91, 155, 213);
+            btnZoomIn.FlatStyle = FlatStyle.Flat;
+            btnZoomIn.Font = new Font("Tahoma", 12F, FontStyle.Bold);
+            btnZoomIn.ForeColor = Color.FromArgb(41, 128, 185);
+            btnZoomIn.Location = new Point(456, 6);
+            btnZoomIn.MinimumSize = new Size(43, 36);
+            btnZoomIn.Name = "btnZoomIn";
+            btnZoomIn.Size = new Size(43, 36);
+            btnZoomIn.TabIndex = 3;
+            btnZoomIn.Text = "+";
+            btnZoomIn.UseVisualStyleBackColor = false;
+            // 
+            // panelButtons
+            // 
+            panelButtons.Controls.Add(btnManageStructure);
+            panelButtons.Controls.Add(btnManageCategories);
+            panelButtons.Controls.Add(btnDelete);
+            panelButtons.Controls.Add(btnEdit);
+            panelButtons.Controls.Add(btnAdd);
+            panelButtons.Location = new Point(0, 51);
+            panelButtons.Name = "panelButtons";
+            panelButtons.RightToLeft = RightToLeft.Yes;
+            panelButtons.Size = new Size(560, 45);
+            panelButtons.TabIndex = 1;
+            // 
+            // btnManageStructure
+            // 
+            btnManageStructure.Font = new Font("Tahoma", 10.2F);
+            btnManageStructure.Location = new Point(437, 4);
+            btnManageStructure.MinimumSize = new Size(120, 36);
+            btnManageStructure.Name = "btnManageStructure";
+            btnManageStructure.Size = new Size(122, 36);
+            btnManageStructure.TabIndex = 6;
+            btnManageStructure.Text = "مدیریت ساختار";
+            btnManageStructure.UseVisualStyleBackColor = true;
+            // 
+            // btnManageCategories
+            // 
+            btnManageCategories.Font = new Font("Tahoma", 10.2F);
+            btnManageCategories.Location = new Point(328, 4);
+            btnManageCategories.MinimumSize = new Size(107, 36);
+            btnManageCategories.Name = "btnManageCategories";
+            btnManageCategories.Size = new Size(114, 36);
+            btnManageCategories.TabIndex = 3;
+            btnManageCategories.Text = "مدیریت دسته‌ها";
+            btnManageCategories.UseVisualStyleBackColor = true;
+            // 
+            // btnDelete
+            // 
+            btnDelete.Font = new Font("Tahoma", 10.2F);
+            btnDelete.Location = new Point(5, 4);
+            btnDelete.MinimumSize = new Size(101, 36);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new Size(106, 36);
+            btnDelete.TabIndex = 2;
+            btnDelete.Text = "حذف";
+            btnDelete.UseVisualStyleBackColor = true;
+            // 
+            // btnEdit
+            // 
+            btnEdit.Font = new Font("Tahoma", 10.2F);
+            btnEdit.Location = new Point(112, 4);
+            btnEdit.MinimumSize = new Size(101, 36);
+            btnEdit.Name = "btnEdit";
+            btnEdit.Size = new Size(106, 36);
+            btnEdit.TabIndex = 1;
+            btnEdit.Text = "ویرایش";
+            btnEdit.UseVisualStyleBackColor = true;
+            // 
+            // btnAdd
+            // 
+            btnAdd.Font = new Font("Tahoma", 10.2F);
+            btnAdd.Location = new Point(219, 4);
+            btnAdd.MinimumSize = new Size(101, 36);
+            btnAdd.Name = "btnAdd";
+            btnAdd.Size = new Size(106, 36);
+            btnAdd.TabIndex = 0;
+            btnAdd.Text = "افزودن سوال";
+            btnAdd.UseVisualStyleBackColor = true;
+            // 
+            // flowLayoutSearch
+            // 
+            flowLayoutSearch.Controls.Add(lblSearch);
+            flowLayoutSearch.Controls.Add(txtSearch);
+            flowLayoutSearch.Controls.Add(lblCategory);
+            flowLayoutSearch.Controls.Add(cmbCategories);
+            flowLayoutSearch.Dock = DockStyle.Fill;
+            flowLayoutSearch.FlowDirection = FlowDirection.RightToLeft;
+            flowLayoutSearch.Location = new Point(11, 12);
+            flowLayoutSearch.Name = "flowLayoutSearch";
+            flowLayoutSearch.Padding = new Padding(0, 5, 0, 5);
+            flowLayoutSearch.Size = new Size(879, 96);
+            flowLayoutSearch.TabIndex = 0;
+            flowLayoutSearch.WrapContents = false;
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(243)))), ((int)(((byte)(240)))));
-            this.ClientSize = new System.Drawing.Size(900, 550);
-            this.Controls.Add(this.splitContainer1);
-            this.Controls.Add(this.panelTop);
-            this.MinimumSize = new System.Drawing.Size(800, 500);
-            this.Name = "MainForm";
-            this.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.RightToLeftLayout = false;
-            this.Text = "راهنمای پرستاران";
-            this.splitContainer1.Panel1.ResumeLayout(false);
-            this.splitContainer1.Panel2.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();
-            this.splitContainer1.ResumeLayout(false);
-            this.panelListContainer.ResumeLayout(false);
-            this.panelAnswerContainer.ResumeLayout(false);
-            this.flowLayoutSearch.ResumeLayout(false);
-            this.flowLayoutSearch.PerformLayout();
-            this.panelButtonsArea.ResumeLayout(false);
-            this.flowLayoutUserButtons.ResumeLayout(false);
-            this.panelTop.ResumeLayout(false);
-            this.panelButtons.ResumeLayout(false);
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(245, 243, 240);
+            ClientSize = new Size(901, 549);
+            Controls.Add(splitContainer1);
+            Controls.Add(panelTop);
+            Font = new Font("B Nazanin", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 178);
+            MinimumSize = new Size(800, 500);
+            Name = "MainForm";
+            RightToLeft = RightToLeft.Yes;
+            Text = "راهنمای پرستاران";
+            splitContainer1.Panel1.ResumeLayout(false);
+            splitContainer1.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)splitContainer1).EndInit();
+            splitContainer1.ResumeLayout(false);
+            panelListContainer.ResumeLayout(false);
+            panelAnswerContainer.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)picImagePreview).EndInit();
+            panelTop.ResumeLayout(false);
+            panelButtonsArea.ResumeLayout(false);
+            flowLayoutUserButtons.ResumeLayout(false);
+            panelButtons.ResumeLayout(false);
+            flowLayoutSearch.ResumeLayout(false);
+            flowLayoutSearch.PerformLayout();
+            ResumeLayout(false);
 
         }
 
